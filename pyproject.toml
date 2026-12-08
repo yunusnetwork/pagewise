@@ -1,0 +1,22 @@
+[project]
+name = "pagewise"
+version = "0.1.0"
+description = "Pilot-first, budget-aware digitisation of scanned books with vision LLMs: cost forecasts, Gemini batch jobs, zoomed re-reads, hOCR triage and automatic quality gates."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["pillow>=9"]
+authors = [{name = "Yunus Kounkourou"}]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+pagewise = "pagewise.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pagewise"]
